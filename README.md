@@ -1,7 +1,7 @@
 # rerandswat
 
 [![tests](https://github.com/Decadentry/rerandswat/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/rerandswat/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25134318.svg)](https://doi.org/10.5281/zenodo.25134318)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 
@@ -180,7 +180,11 @@ replication found +1.0, CI -3.2 to 5.3), so treat the powers as illustrations, n
 
 ## How to cite
 
-Please cite the software (DOI above, see `CITATION.cff`) and the paper it follows:
+Please cite the software and the paper it follows:
+
+Boustani Hezarani H. rerandswat: plan and analyse re-randomisation studies within trials (v1.0.0). Zenodo; 2026.
+doi:10.5281/zenodo.25134319 (all versions: doi:10.5281/zenodo.25134318). See `CITATION.cff`.
+
 
 Goulao B, Duncan A, Innes K, Ramsay CR, Kahan BC. Using re-randomisation designs to increase the efficiency and
 applicability of retention studies within trials: a case study. *Trials* 2023;24:299.
