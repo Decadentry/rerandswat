@@ -1,0 +1,42 @@
+{
+  "source": "Goulao et al. J Clin Epidemiol 2020;122:35-41, doi:10.1016/j.jclinepi.2020.01.018",
+  "baseline": 0.75,
+  "rows": [
+    {
+      "swat": "sticker (SWAT1)",
+      "risk_difference": 0.014,
+      "power_parallel_1026": 0.07530595913224393,
+      "power_rerand_2052": 0.11108065614542317,
+      "power_rerand_3078": 0.14579970611417042,
+      "units_needed_total_80": 29464,
+      "units_needed_total_90": 39442
+    },
+    {
+      "swat": "theory-informed letter (SWAT2)",
+      "risk_difference": 0.07,
+      "power_parallel_1026": 0.779866411370276,
+      "power_rerand_2052": 0.9716887917332688,
+      "power_rerand_3078": 0.997254521753488,
+      "units_needed_total_80": 1080,
+      "units_needed_total_90": 1444
+    },
+    {
+      "swat": "newsletter (SWAT3)",
+      "risk_difference": 0.008,
+      "power_parallel_1026": 0.04820225883296105,
+      "power_rerand_2052": 0.061864541013756685,
+      "power_rerand_3078": 0.07426421105683453,
+      "units_needed_total_80": 90988,
+      "units_needed_total_90": 121806
+    },
+    {
+      "swat": "letter pooled",
+      "risk_difference": 0.034,
+      "power_parallel_1026": 0.25065955423611597,
+      "power_rerand_2052": 0.4449469472819917,
+      "power_rerand_3078": 0.6069185574239191,
+      "units_needed_total_80": 4852,
+      "units_needed_total_90": 6494
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "population_control_rate": 0.75,
+  "sigma_u": 1.5,
+  "carryover_log_or": 0.8,
+  "lagged_effect_on_next_response_rd": 0.09601621870092825,
+  "within_participant_contrast_switchers_rd": -0.04874536198981888,
+  "n_switchers": 99989
+}

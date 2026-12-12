@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "rerandswat: plan and analyse re-randomisation studies within trials"
+abstract: "Python library and CLI for re-randomisation SWATs (studies within a trial) of retention interventions: power and minimum detectable difference, simulation of correlated retention outcomes with changing effects, carry-over and withdrawal, independence, cluster-robust, GEE and random-intercept estimators, randomisation lists and a design-requirement checker; reproduces the planning numbers of Goulao et al. (2023). Research and education use only."
+type: software
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/Decadentry/rerandswat"
+keywords:
+  - re-randomisation
+  - study within a trial
+  - SWAT
+  - trial retention
+  - randomised trials
+  - sample size
+  - simulation study
+references:
+  - type: article
+    title: "Using re-randomisation designs to increase the efficiency and applicability of retention studies within trials: a case study"
+    authors:
+      - family-names: "Goulao"
+        given-names: "Beatriz"
+      - family-names: "Duncan"
+        given-names: "Anne"
+      - family-names: "Innes"
+        given-names: "Karen"
+      - family-names: "Ramsay"
+        given-names: "Craig R"
+      - family-names: "Kahan"
+        given-names: "Brennan C"
+    journal: "Trials"
+    year: 2023
+    volume: 24
+    start: 299
+    doi: "10.1186/s13063-023-07323-y"

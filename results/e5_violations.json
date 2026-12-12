@@ -1,0 +1,852 @@
+{
+  "independent_carry0.0": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.8221486004027491,
+        0.8221486004027491
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 1.5,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.0,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "independent",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261262,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": -0.0006591325003070134,
+        "bias": -0.0006591325003070134,
+        "bias_mcse": 0.00043218199906705306,
+        "empirical_se": 0.019327766571313628,
+        "empirical_se_mcse": 0.0003056752506144654,
+        "mean_model_se": 0.019114542311698075,
+        "se_ratio": 0.9889679824707723,
+        "coverage": 0.9525,
+        "coverage_mcse": 0.00475624589355933,
+        "rejection_rate": 0.0475,
+        "rejection_mcse": 0.004756245893559331
+      },
+      "independence_robust": {
+        "mean_estimate": -0.0006591325003069303,
+        "bias": -0.0006591325003069303,
+        "bias_mcse": 0.00043218199906705306,
+        "empirical_se": 0.019327766571313628,
+        "empirical_se_mcse": 0.0003056752506144654,
+        "mean_model_se": 0.019121858866908086,
+        "se_ratio": 0.9893465339802296,
+        "coverage": 0.952,
+        "coverage_mcse": 0.004779958158812692,
+        "rejection_rate": 0.048,
+        "rejection_mcse": 0.0047799581588126895
+      },
+      "gee_exchangeable": {
+        "mean_estimate": -0.0007353032765798591,
+        "bias": -0.0007353032765798591,
+        "bias_mcse": 0.0004156416183222337,
+        "empirical_se": 0.018588058256930735,
+        "empirical_se_mcse": 0.0002939765101756095,
+        "mean_model_se": 0.018442755296373483,
+        "se_ratio": 0.9921829941272605,
+        "coverage": 0.957,
+        "coverage_mcse": 0.004536022486716751,
+        "rejection_rate": 0.043,
+        "rejection_mcse": 0.004536022486716748
+      },
+      "gls_random_intercept": {
+        "mean_estimate": -0.0007353032765798591,
+        "bias": -0.0007353032765798591,
+        "bias_mcse": 0.0004156416183222337,
+        "empirical_se": 0.018588058256930735,
+        "empirical_se_mcse": 0.0002939765101756095,
+        "mean_model_se": 0.01844990924691234,
+        "se_ratio": 0.9925678622205263,
+        "coverage": 0.958,
+        "coverage_mcse": 0.00448530935387962,
+        "rejection_rate": 0.042,
+        "rejection_mcse": 0.004485309353879618
+      }
+    }
+  },
+  "alternate_carry0.0": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.8221486004027491,
+        0.8221486004027491
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 1.5,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.0,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "alternate",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261262,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": 0.0009571150097465913,
+        "bias": 0.0009571150097465913,
+        "bias_mcse": 0.00036859872893740364,
+        "empirical_se": 0.016484236286481067,
+        "empirical_se_mcse": 0.00026070384487863243,
+        "mean_model_se": 0.019107980158230543,
+        "se_ratio": 1.1591668443809704,
+        "coverage": 0.974,
+        "coverage_mcse": 0.0035583704135460676,
+        "rejection_rate": 0.026,
+        "rejection_mcse": 0.003558370413546066
+      },
+      "independence_robust": {
+        "mean_estimate": 0.0009571150097465885,
+        "bias": 0.0009571150097465885,
+        "bias_mcse": 0.00036859872893740364,
+        "empirical_se": 0.016484236286481067,
+        "empirical_se_mcse": 0.00026070384487863243,
+        "mean_model_se": 0.0164260793514707,
+        "se_ratio": 0.9964719666716945,
+        "coverage": 0.9455,
+        "coverage_mcse": 0.005075911248239078,
+        "rejection_rate": 0.0545,
+        "rejection_mcse": 0.005075911248239078
+      },
+      "gee_exchangeable": {
+        "mean_estimate": 0.000957115009746597,
+        "bias": 0.000957115009746597,
+        "bias_mcse": 0.00036859872893740364,
+        "empirical_se": 0.016484236286481067,
+        "empirical_se_mcse": 0.00026070384487863243,
+        "mean_model_se": 0.016414069544548382,
+        "se_ratio": 0.9957434035333362,
+        "coverage": 0.9455,
+        "coverage_mcse": 0.005075911248239078,
+        "rejection_rate": 0.0545,
+        "rejection_mcse": 0.005075911248239078
+      },
+      "gls_random_intercept": {
+        "mean_estimate": 0.000957115009746597,
+        "bias": 0.000957115009746597,
+        "bias_mcse": 0.00036859872893740364,
+        "empirical_se": 0.016484236286481067,
+        "empirical_se_mcse": 0.00026070384487863243,
+        "mean_model_se": 0.016419220769291552,
+        "se_ratio": 0.9960558975217533,
+        "coverage": 0.9455,
+        "coverage_mcse": 0.005075911248239078,
+        "rejection_rate": 0.0545,
+        "rejection_mcse": 0.005075911248239078
+      }
+    }
+  },
+  "independent_carry0.4": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.8221486004027491,
+        0.8221486004027491
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 1.5,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.4,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "independent",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261266,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": -2.0426307044230262e-05,
+        "bias": -2.0426307044230262e-05,
+        "bias_mcse": 0.00040898014631614125,
+        "empirical_se": 0.01829014817221404,
+        "empirical_se_mcse": 0.00028926496011262863,
+        "mean_model_se": 0.018766911833635446,
+        "se_ratio": 1.0260666921302306,
+        "coverage": 0.9575,
+        "coverage_mcse": 0.004510751046111944,
+        "rejection_rate": 0.0425,
+        "rejection_mcse": 0.0045107510461119445
+      },
+      "independence_robust": {
+        "mean_estimate": -2.0426307044145704e-05,
+        "bias": -2.0426307044145704e-05,
+        "bias_mcse": 0.00040898014631614125,
+        "empirical_se": 0.01829014817221404,
+        "empirical_se_mcse": 0.00028926496011262863,
+        "mean_model_se": 0.01877529716800896,
+        "se_ratio": 1.0265251539368034,
+        "coverage": 0.956,
+        "coverage_mcse": 0.004586065852122058,
+        "rejection_rate": 0.044,
+        "rejection_mcse": 0.0045860658521220555
+      },
+      "gee_exchangeable": {
+        "mean_estimate": -0.006584182397384046,
+        "bias": -0.006584182397384046,
+        "bias_mcse": 0.00040017535291262963,
+        "empirical_se": 0.017896385840652167,
+        "empirical_se_mcse": 0.0002830374739238542,
+        "mean_model_se": 0.018126640370045435,
+        "se_ratio": 1.0128659792789132,
+        "coverage": 0.939,
+        "coverage_mcse": 0.005351588549206677,
+        "rejection_rate": 0.061,
+        "rejection_mcse": 0.005351588549206675
+      },
+      "gls_random_intercept": {
+        "mean_estimate": -0.006584182397384046,
+        "bias": -0.006584182397384046,
+        "bias_mcse": 0.00040017535291262963,
+        "empirical_se": 0.017896385840652167,
+        "empirical_se_mcse": 0.0002830374739238542,
+        "mean_model_se": 0.01814118538673021,
+        "se_ratio": 1.0136787141413757,
+        "coverage": 0.9375,
+        "coverage_mcse": 0.005412658773652742,
+        "rejection_rate": 0.0625,
+        "rejection_mcse": 0.005412658773652742
+      }
+    }
+  },
+  "alternate_carry0.4": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.8221486004027491,
+        0.8221486004027491
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 1.5,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.4,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "alternate",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261266,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": -0.02658528265107212,
+        "bias": -0.02658528265107212,
+        "bias_mcse": 0.000359616886529063,
+        "empirical_se": 0.016082556082716266,
+        "empirical_se_mcse": 0.00025435113482806136,
+        "mean_model_se": 0.018748213706199727,
+        "se_ratio": 1.165748380405041,
+        "coverage": 0.746,
+        "coverage_mcse": 0.009733550225893941,
+        "rejection_rate": 0.254,
+        "rejection_mcse": 0.009733550225893941
+      },
+      "independence_robust": {
+        "mean_estimate": -0.02658528265107212,
+        "bias": -0.02658528265107212,
+        "bias_mcse": 0.000359616886529063,
+        "empirical_se": 0.016082556082716266,
+        "empirical_se_mcse": 0.00025435113482806136,
+        "mean_model_se": 0.016175058961178997,
+        "se_ratio": 1.0057517522704083,
+        "coverage": 0.6385,
+        "coverage_mcse": 0.010742852274884916,
+        "rejection_rate": 0.3615,
+        "rejection_mcse": 0.010742852274884916
+      },
+      "gee_exchangeable": {
+        "mean_estimate": -0.026585282651072115,
+        "bias": -0.026585282651072115,
+        "bias_mcse": 0.00035961688652906304,
+        "empirical_se": 0.01608255608271627,
+        "empirical_se_mcse": 0.0002543511348280614,
+        "mean_model_se": 0.016163232685966016,
+        "se_ratio": 1.0050164042851653,
+        "coverage": 0.638,
+        "coverage_mcse": 0.010746069048726608,
+        "rejection_rate": 0.362,
+        "rejection_mcse": 0.010746069048726608
+      },
+      "gls_random_intercept": {
+        "mean_estimate": -0.026585282651072115,
+        "bias": -0.026585282651072115,
+        "bias_mcse": 0.00035961688652906304,
+        "empirical_se": 0.01608255608271627,
+        "empirical_se_mcse": 0.0002543511348280614,
+        "mean_model_se": 0.01616838180042231,
+        "se_ratio": 1.0053365719519098,
+        "coverage": 0.6385,
+        "coverage_mcse": 0.010742852274884916,
+        "rejection_rate": 0.3615,
+        "rejection_mcse": 0.010742852274884916
+      }
+    }
+  },
+  "independent_carry0.8": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.8221486004027491,
+        0.8221486004027491
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 1.5,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.8,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "independent",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261270,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": 0.0008154255866537917,
+        "bias": 0.0008154255866537917,
+        "bias_mcse": 0.0004126686440590013,
+        "empirical_se": 0.018455102805971835,
+        "empirical_se_mcse": 0.00029187377416405497,
+        "mean_model_se": 0.0184566295735176,
+        "se_ratio": 1.0000827287478058,
+        "coverage": 0.9495,
+        "coverage_mcse": 0.0048964145045124596,
+        "rejection_rate": 0.0505,
+        "rejection_mcse": 0.00489641450451246
+      },
+      "independence_robust": {
+        "mean_estimate": 0.0008154255866538749,
+        "bias": 0.0008154255866538749,
+        "bias_mcse": 0.00041266864405900127,
+        "empirical_se": 0.018455102805971832,
+        "empirical_se_mcse": 0.0002918737741640549,
+        "mean_model_se": 0.018459358361072344,
+        "se_ratio": 1.0002305896176928,
+        "coverage": 0.95,
+        "coverage_mcse": 0.004873397172404485,
+        "rejection_rate": 0.05,
+        "rejection_mcse": 0.004873397172404482
+      },
+      "gee_exchangeable": {
+        "mean_estimate": -0.010929228145276615,
+        "bias": -0.010929228145276615,
+        "bias_mcse": 0.00039807340628819925,
+        "empirical_se": 0.017802383929906115,
+        "empirical_se_mcse": 0.0002815508014974506,
+        "mean_model_se": 0.01787836872918143,
+        "se_ratio": 1.004268237308806,
+        "coverage": 0.9045,
+        "coverage_mcse": 0.006571900410079265,
+        "rejection_rate": 0.0955,
+        "rejection_mcse": 0.006571900410079264
+      },
+      "gls_random_intercept": {
+        "mean_estimate": -0.010929228145276615,
+        "bias": -0.010929228145276615,
+        "bias_mcse": 0.00039807340628819925,
+        "empirical_se": 0.017802383929906115,
+        "empirical_se_mcse": 0.0002815508014974506,
+        "mean_model_se": 0.01789423317379217,
+        "se_ratio": 1.0051593788926076,
+        "coverage": 0.907,
+        "coverage_mcse": 0.006494266702253611,
+        "rejection_rate": 0.093,
+        "rejection_mcse": 0.0064942667022536114
+      }
+    }
+  },
+  "alternate_carry0.8": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.8221486004027491,
+        0.8221486004027491
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 1.5,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.8,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "alternate",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261270,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": -0.048190058479532165,
+        "bias": -0.048190058479532165,
+        "bias_mcse": 0.000360190405368753,
+        "empirical_se": 0.016108204624954738,
+        "empirical_se_mcse": 0.0002547567753115447,
+        "mean_model_se": 0.01842458296065735,
+        "se_ratio": 1.1438011491432194,
+        "coverage": 0.2315,
+        "coverage_mcse": 0.009431536195127493,
+        "rejection_rate": 0.7685,
+        "rejection_mcse": 0.009431536195127495
+      },
+      "independence_robust": {
+        "mean_estimate": -0.04819005847953216,
+        "bias": -0.04819005847953216,
+        "bias_mcse": 0.000360190405368753,
+        "empirical_se": 0.016108204624954738,
+        "empirical_se_mcse": 0.0002547567753115447,
+        "mean_model_se": 0.015999131482258525,
+        "se_ratio": 0.9932287213109251,
+        "coverage": 0.156,
+        "coverage_mcse": 0.00811369213120636,
+        "rejection_rate": 0.844,
+        "rejection_mcse": 0.00811369213120636
+      },
+      "gee_exchangeable": {
+        "mean_estimate": -0.04819005847953215,
+        "bias": -0.04819005847953215,
+        "bias_mcse": 0.000360190405368753,
+        "empirical_se": 0.016108204624954738,
+        "empirical_se_mcse": 0.0002547567753115447,
+        "mean_model_se": 0.015987433835125856,
+        "se_ratio": 0.9925025294475224,
+        "coverage": 0.156,
+        "coverage_mcse": 0.00811369213120636,
+        "rejection_rate": 0.844,
+        "rejection_mcse": 0.00811369213120636
+      },
+      "gls_random_intercept": {
+        "mean_estimate": -0.04819005847953215,
+        "bias": -0.04819005847953215,
+        "bias_mcse": 0.000360190405368753,
+        "empirical_se": 0.016108204624954738,
+        "empirical_se_mcse": 0.0002547567753115447,
+        "mean_model_se": 0.015992662500445332,
+        "se_ratio": 0.9928271258529701,
+        "coverage": 0.156,
+        "coverage_mcse": 0.00811369213120636,
+        "rejection_rate": 0.844,
+        "rejection_mcse": 0.00811369213120636
+      }
+    }
+  },
+  "posthoc_independent_carry0.8_sigma0.0": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.7499999999999999,
+        0.7499999999999999
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 0.0,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.8,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "independent",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261292,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": -0.0002558001372700962,
+        "bias": -0.0002558001372700962,
+        "bias_mcse": 0.00040956358085715995,
+        "empirical_se": 0.018316240158096825,
+        "empirical_se_mcse": 0.00028967761380928423,
+        "mean_model_se": 0.0182901999753063,
+        "se_ratio": 0.9985783008649287,
+        "coverage": 0.948,
+        "coverage_mcse": 0.0049646752159632785,
+        "rejection_rate": 0.052,
+        "rejection_mcse": 0.004964675215963275
+      },
+      "independence_robust": {
+        "mean_estimate": -0.00025580013727001294,
+        "bias": -0.00025580013727001294,
+        "bias_mcse": 0.0004095635808571598,
+        "empirical_se": 0.018316240158096818,
+        "empirical_se_mcse": 0.0002896776138092841,
+        "mean_model_se": 0.018312261237705782,
+        "se_ratio": 0.9997827654389387,
+        "coverage": 0.9465,
+        "coverage_mcse": 0.005031786462082825,
+        "rejection_rate": 0.0535,
+        "rejection_mcse": 0.005031786462082826
+      },
+      "gee_exchangeable": {
+        "mean_estimate": 0.0001003337563166053,
+        "bias": 0.0001003337563166053,
+        "bias_mcse": 0.0004124188324394886,
+        "empirical_se": 0.01844393089071584,
+        "empirical_se_mcse": 0.00029169708649643853,
+        "mean_model_se": 0.01828919476389582,
+        "se_ratio": 0.9916104583270853,
+        "coverage": 0.9465,
+        "coverage_mcse": 0.005031786462082825,
+        "rejection_rate": 0.0535,
+        "rejection_mcse": 0.005031786462082826
+      },
+      "gls_random_intercept": {
+        "mean_estimate": 0.0001003337563166053,
+        "bias": 0.0001003337563166053,
+        "bias_mcse": 0.0004124188324394886,
+        "empirical_se": 0.01844393089071584,
+        "empirical_se_mcse": 0.00029169708649643853,
+        "mean_model_se": 0.018289520113649083,
+        "se_ratio": 0.9916280982626929,
+        "coverage": 0.9465,
+        "coverage_mcse": 0.005031786462082825,
+        "rejection_rate": 0.0535,
+        "rejection_mcse": 0.005031786462082826
+      }
+    }
+  },
+  "posthoc_independent_carry0.8_sigma3.0": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.912615173831344,
+        0.912615173831344
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 3.0,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.8,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "independent",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261295,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": 0.00024881736381874187,
+        "bias": 0.00024881736381874187,
+        "bias_mcse": 0.0004070515519792274,
+        "empirical_se": 0.018203898811446833,
+        "empirical_se_mcse": 0.00028790089692040324,
+        "mean_model_se": 0.01867429870005725,
+        "se_ratio": 1.0258406121393415,
+        "coverage": 0.9555,
+        "coverage_mcse": 0.004610843198374891,
+        "rejection_rate": 0.0445,
+        "rejection_mcse": 0.004610843198374892
+      },
+      "independence_robust": {
+        "mean_estimate": 0.000248817363818826,
+        "bias": 0.000248817363818826,
+        "bias_mcse": 0.0004070515519792274,
+        "empirical_se": 0.018203898811446833,
+        "empirical_se_mcse": 0.00028790089692040324,
+        "mean_model_se": 0.018680762984707534,
+        "se_ratio": 1.026195716544021,
+        "coverage": 0.955,
+        "coverage_mcse": 0.004635461142108735,
+        "rejection_rate": 0.045,
+        "rejection_mcse": 0.004635461142108733
+      },
+      "gee_exchangeable": {
+        "mean_estimate": -0.01673040616734265,
+        "bias": -0.01673040616734265,
+        "bias_mcse": 0.000358672399709587,
+        "empirical_se": 0.016040317348072246,
+        "empirical_se_mcse": 0.00025368311476737257,
+        "mean_model_se": 0.01615494141208599,
+        "se_ratio": 1.00714599727215,
+        "coverage": 0.827,
+        "coverage_mcse": 0.008457866161154362,
+        "rejection_rate": 0.173,
+        "rejection_mcse": 0.00845786616115436
+      },
+      "gls_random_intercept": {
+        "mean_estimate": -0.01673040616734265,
+        "bias": -0.01673040616734265,
+        "bias_mcse": 0.000358672399709587,
+        "empirical_se": 0.016040317348072246,
+        "empirical_se_mcse": 0.00025368311476737257,
+        "mean_model_se": 0.016172132537974386,
+        "se_ratio": 1.0082177420210443,
+        "coverage": 0.8245,
+        "coverage_mcse": 0.008505872971071223,
+        "rejection_rate": 0.1755,
+        "rejection_mcse": 0.008505872971071223
+      }
+    }
+  },
+  "fixed_sigma1.5": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.8221486004027491,
+        0.8221486004027491
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 1.5,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.0,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "fixed",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261283,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": -0.0007587439463274215,
+        "bias": -0.0007587439463274215,
+        "bias_mcse": 0.00048448811659826,
+        "empirical_se": 0.021666967260091072,
+        "empirical_se_mcse": 0.00034267051098980727,
+        "mean_model_se": 0.01911536837933475,
+        "se_ratio": 0.882235531621623,
+        "coverage": 0.91,
+        "coverage_mcse": 0.0063992187023104614,
+        "rejection_rate": 0.09,
+        "rejection_mcse": 0.006399218702310462
+      },
+      "independence_robust": {
+        "mean_estimate": -0.0007587439463273407,
+        "bias": -0.0007587439463273407,
+        "bias_mcse": 0.00048448811659825995,
+        "empirical_se": 0.02166696726009107,
+        "empirical_se_mcse": 0.0003426705109898072,
+        "mean_model_se": 0.02146602454821744,
+        "se_ratio": 0.9907258496557684,
+        "coverage": 0.9455,
+        "coverage_mcse": 0.005075911248239078,
+        "rejection_rate": 0.0545,
+        "rejection_mcse": 0.005075911248239078
+      },
+      "gee_exchangeable": {
+        "mean_estimate": -0.0007587439463268693,
+        "bias": -0.0007587439463268693,
+        "bias_mcse": 0.0004844881165982607,
+        "empirical_se": 0.021666967260091104,
+        "empirical_se_mcse": 0.00034267051098980776,
+        "mean_model_se": 0.021450329822489095,
+        "se_ratio": 0.9900014877485398,
+        "coverage": 0.9455,
+        "coverage_mcse": 0.005075911248239078,
+        "rejection_rate": 0.0545,
+        "rejection_mcse": 0.005075911248239078
+      },
+      "gls_random_intercept": {
+        "mean_estimate": -0.0007587439463268693,
+        "bias": -0.0007587439463268693,
+        "bias_mcse": 0.0004844881165982607,
+        "empirical_se": 0.021666967260091104,
+        "empirical_se_mcse": 0.00034267051098980776,
+        "mean_model_se": 0.02146305480608678,
+        "se_ratio": 0.9905887865359028,
+        "coverage": 0.9455,
+        "coverage_mcse": 0.005075911248239078,
+        "rejection_rate": 0.0545,
+        "rejection_mcse": 0.005075911248239078
+      }
+    }
+  },
+  "fixed_sigma3.0": {
+    "scenario": {
+      "n_participants": 1026,
+      "p_control": [
+        0.912615173831344,
+        0.912615173831344
+      ],
+      "log_or": [
+        0.0,
+        0.0
+      ],
+      "sigma_u": 3.0,
+      "effect_by_propensity": 0.0,
+      "carryover_log_or": 0.0,
+      "withdraw_if_responded": 0.0,
+      "withdraw_if_not": 0.0,
+      "allocation": "fixed",
+      "block_size": 4,
+      "design": "rerandomisation"
+    },
+    "reps": 2000,
+    "seed": 20261285,
+    "alpha": 0.05,
+    "true_rd": 0.0,
+    "true_rd_mcse": 0.0,
+    "true_rd_by_opportunity": [
+      0.0,
+      0.0
+    ],
+    "mean_units": 2052.0,
+    "estimators": {
+      "independence_z": {
+        "mean_estimate": 1.6723879044354128e-05,
+        "bias": 1.6723879044354128e-05,
+        "bias_mcse": 0.0005331625117537355,
+        "empirical_se": 0.023843752386717668,
+        "empirical_se_mcse": 0.00037709711360115085,
+        "mean_model_se": 0.019120926368540517,
+        "se_ratio": 0.8019260583829904,
+        "coverage": 0.8805,
+        "coverage_mcse": 0.0072532665055132246,
+        "rejection_rate": 0.1195,
+        "rejection_mcse": 0.007253266505513223
+      },
+      "independence_robust": {
+        "mean_estimate": 1.672387904443523e-05,
+        "bias": 1.672387904443523e-05,
+        "bias_mcse": 0.0005331625117537355,
+        "empirical_se": 0.023843752386717668,
+        "empirical_se_mcse": 0.00037709711360115085,
+        "mean_model_se": 0.023537591226580317,
+        "se_ratio": 0.9871596905062686,
+        "coverage": 0.952,
+        "coverage_mcse": 0.004779958158812692,
+        "rejection_rate": 0.048,
+        "rejection_mcse": 0.0047799581588126895
+      },
+      "gee_exchangeable": {
+        "mean_estimate": 1.672387904384437e-05,
+        "bias": 1.672387904384437e-05,
+        "bias_mcse": 0.0005331625117537393,
+        "empirical_se": 0.023843752386717838,
+        "empirical_se_mcse": 0.00037709711360115356,
+        "mean_model_se": 0.023520381890134372,
+        "se_ratio": 0.986437935970028,
+        "coverage": 0.952,
+        "coverage_mcse": 0.004779958158812692,
+        "rejection_rate": 0.048,
+        "rejection_mcse": 0.0047799581588126895
+      },
+      "gls_random_intercept": {
+        "mean_estimate": 1.672387904384437e-05,
+        "bias": 1.672387904384437e-05,
+        "bias_mcse": 0.0005331625117537393,
+        "empirical_se": 0.023843752386717838,
+        "empirical_se_mcse": 0.00037709711360115356,
+        "mean_model_se": 0.023536590551221793,
+        "se_ratio": 0.9871177224744563,
+        "coverage": 0.9525,
+        "coverage_mcse": 0.00475624589355933,
+        "rejection_rate": 0.0475,
+        "rejection_mcse": 0.004756245893559331
+      }
+    }
+  }
+}

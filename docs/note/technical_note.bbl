@@ -1,0 +1,66 @@
+\begin{thebibliography}{8}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Goulao et~al.(2023)Goulao, Duncan, Innes, Ramsay, and
+  Kahan]{goulao2023}
+Beatriz Goulao, Anne Duncan, Karen Innes, Craig~R. Ramsay, and Brennan~C.
+  Kahan.
+\newblock Using re-randomisation designs to increase the efficiency and
+  applicability of retention studies within trials: a case study.
+\newblock \emph{Trials}, 24:\penalty0 299, 2023.
+\newblock \doi{10.1186/s13063-023-07323-y}.
+
+\bibitem[Treweek et~al.(2018)Treweek, Bevan, Bower, et~al.]{treweek2018}
+Shaun Treweek, Simon Bevan, Peter Bower, et~al.
+\newblock Trial forge guidance 1: what is a study within a trial ({SWAT})?
+\newblock \emph{Trials}, 19:\penalty0 139, 2018.
+\newblock \doi{10.1186/s13063-018-2535-5}.
+
+\bibitem[Gillies et~al.(2021)Gillies, Kearney, Keenan, et~al.]{gillies2021}
+Katie Gillies, Anna Kearney, Ciara Keenan, et~al.
+\newblock Strategies to improve retention in randomised trials.
+\newblock \emph{Cochrane Database of Systematic Reviews}, 3:\penalty0 MR000032,
+  2021.
+\newblock \doi{10.1002/14651858.MR000032.pub3}.
+
+\bibitem[Kahan et~al.(2015)Kahan, Forbes, Dor{\'e}, and Morris]{kahan2015}
+Brennan~C. Kahan, Andrew~B. Forbes, Caroline~J. Dor{\'e}, and Tim~P. Morris.
+\newblock A re-randomisation design for clinical trials.
+\newblock \emph{BMC Medical Research Methodology}, 15:\penalty0 96, 2015.
+\newblock \doi{10.1186/s12874-015-0082-2}.
+
+\bibitem[Kahan et~al.(2021)Kahan, White, Eldridge, and Hooper]{kahan2021}
+Brennan~C. Kahan, Ian~R. White, Sandra Eldridge, and Richard Hooper.
+\newblock Independence estimators for re-randomisation trials in multi-episode
+  settings: a simulation study.
+\newblock \emph{BMC Medical Research Methodology}, 21:\penalty0 235, 2021.
+\newblock \doi{10.1186/s12874-021-01433-4}.
+
+\bibitem[Kahan et~al.(2022)Kahan, White, Hooper, and Eldridge]{kahan2022}
+Brennan~C. Kahan, Ian~R. White, Richard Hooper, and Sandra Eldridge.
+\newblock Re-randomisation trials in multi-episode settings: estimands and
+  independence estimators.
+\newblock \emph{Statistical Methods in Medical Research}, 31\penalty0
+  (7):\penalty0 1342--1354, 2022.
+\newblock \doi{10.1177/09622802221094140}.
+
+\bibitem[Morris et~al.(2019)Morris, White, and Crowther]{morris2019}
+Tim~P. Morris, Ian~R. White, and Michael~J. Crowther.
+\newblock Using simulation studies to evaluate statistical methods.
+\newblock \emph{Statistics in Medicine}, 38\penalty0 (11):\penalty0 2074--2102,
+  2019.
+\newblock \doi{10.1002/sim.8086}.
+
+\bibitem[Goulao et~al.(2020)Goulao, Duncan, Floate, Clarkson, and
+  Ramsay]{goulao2020}
+Beatriz Goulao, Anne Duncan, Ruth Floate, Jan Clarkson, and Craig Ramsay.
+\newblock Three behavior change theory-informed randomized studies within a
+  trial to improve response rates to trial postal questionnaires.
+\newblock \emph{Journal of Clinical Epidemiology}, 122:\penalty0 35--41, 2020.
+\newblock \doi{10.1016/j.jclinepi.2020.01.018}.
+
+\end{thebibliography}

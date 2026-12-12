@@ -1,0 +1,348 @@
+{
+  "scenarios": [
+    {
+      "scenario": {
+        "n_participants": 1026,
+        "p_control": [
+          0.7499999999999999,
+          0.7499999999999999
+        ],
+        "log_or": [
+          0.0,
+          0.0
+        ],
+        "sigma_u": 0.0,
+        "effect_by_propensity": 0.0,
+        "carryover_log_or": 0.0,
+        "withdraw_if_responded": 0.0,
+        "withdraw_if_not": 0.0,
+        "allocation": "independent",
+        "block_size": 4,
+        "design": "rerandomisation"
+      },
+      "reps": 2000,
+      "seed": 20261212,
+      "alpha": 0.05,
+      "true_rd": 0.0,
+      "true_rd_mcse": 0.0,
+      "true_rd_by_opportunity": [
+        0.0,
+        0.0
+      ],
+      "mean_units": 2052.0,
+      "estimators": {
+        "independence_z": {
+          "mean_estimate": 0.000241538548254631,
+          "bias": 0.000241538548254631,
+          "bias_mcse": 0.0004389666468121198,
+          "empirical_se": 0.019631185242540827,
+          "empirical_se_mcse": 0.00031047392086052165,
+          "mean_model_se": 0.019119991539136585,
+          "se_ratio": 0.9739601202327568,
+          "coverage": 0.9425,
+          "coverage_mcse": 0.005205465877325487,
+          "rejection_rate": 0.0575,
+          "rejection_mcse": 0.005205465877325487
+        },
+        "independence_robust": {
+          "mean_estimate": 0.00024153854825470982,
+          "bias": 0.00024153854825470982,
+          "bias_mcse": 0.00043896664681211965,
+          "empirical_se": 0.01963118524254082,
+          "empirical_se_mcse": 0.00031047392086052154,
+          "mean_model_se": 0.01912383691732609,
+          "se_ratio": 0.9741560013342798,
+          "coverage": 0.944,
+          "coverage_mcse": 0.005141206084179083,
+          "rejection_rate": 0.056,
+          "rejection_mcse": 0.005141206084179081
+        },
+        "gee_exchangeable": {
+          "mean_estimate": 0.0002606565328255742,
+          "bias": 0.0002606565328255742,
+          "bias_mcse": 0.00043909348492383285,
+          "empirical_se": 0.019636857615339388,
+          "empirical_se_mcse": 0.0003105636313798608,
+          "mean_model_se": 0.019100323108543975,
+          "se_ratio": 0.9726771707925255,
+          "coverage": 0.943,
+          "coverage_mcse": 0.005184158562389852,
+          "rejection_rate": 0.057,
+          "rejection_mcse": 0.00518415856238985
+        },
+        "gls_random_intercept": {
+          "mean_estimate": 0.0002606565328255742,
+          "bias": 0.0002606565328255742,
+          "bias_mcse": 0.00043909348492383285,
+          "empirical_se": 0.019636857615339388,
+          "empirical_se_mcse": 0.0003105636313798608,
+          "mean_model_se": 0.019119366943713592,
+          "se_ratio": 0.9736469713350899,
+          "coverage": 0.944,
+          "coverage_mcse": 0.005141206084179083,
+          "rejection_rate": 0.056,
+          "rejection_mcse": 0.005141206084179081
+        }
+      },
+      "within_participant_correlation_note": "sigma_u is the SD of the participant random intercept on the logit scale"
+    },
+    {
+      "scenario": {
+        "n_participants": 1026,
+        "p_control": [
+          0.7883339902704698,
+          0.7883339902704698
+        ],
+        "log_or": [
+          0.0,
+          0.0
+        ],
+        "sigma_u": 1.0,
+        "effect_by_propensity": 0.0,
+        "carryover_log_or": 0.0,
+        "withdraw_if_responded": 0.0,
+        "withdraw_if_not": 0.0,
+        "allocation": "independent",
+        "block_size": 4,
+        "design": "rerandomisation"
+      },
+      "reps": 2000,
+      "seed": 20261222,
+      "alpha": 0.05,
+      "true_rd": 0.0,
+      "true_rd_mcse": 0.0,
+      "true_rd_by_opportunity": [
+        0.0,
+        0.0
+      ],
+      "mean_units": 2052.0,
+      "estimators": {
+        "independence_z": {
+          "mean_estimate": -0.00010031379718322414,
+          "bias": -0.00010031379718322414,
+          "bias_mcse": 0.0004151263543216001,
+          "empirical_se": 0.01856501495029523,
+          "empirical_se_mcse": 0.0002936120723858212,
+          "mean_model_se": 0.019114205521190107,
+          "se_ratio": 1.0295820160859146,
+          "coverage": 0.957,
+          "coverage_mcse": 0.004536022486716751,
+          "rejection_rate": 0.043,
+          "rejection_mcse": 0.004536022486716748
+        },
+        "independence_robust": {
+          "mean_estimate": -0.00010031379718314118,
+          "bias": -0.00010031379718314118,
+          "bias_mcse": 0.0004151263543216001,
+          "empirical_se": 0.01856501495029523,
+          "empirical_se_mcse": 0.0002936120723858212,
+          "mean_model_se": 0.01911496341265939,
+          "se_ratio": 1.0296228397249643,
+          "coverage": 0.9555,
+          "coverage_mcse": 0.004610843198374891,
+          "rejection_rate": 0.0445,
+          "rejection_mcse": 0.004610843198374892
+        },
+        "gee_exchangeable": {
+          "mean_estimate": -0.00017461955418295836,
+          "bias": -0.00017461955418295836,
+          "bias_mcse": 0.00040971311561462847,
+          "empirical_se": 0.018322927555750795,
+          "empirical_se_mcse": 0.00028978337729449057,
+          "mean_model_se": 0.018885347244714207,
+          "se_ratio": 1.0306948596097512,
+          "coverage": 0.9565,
+          "coverage_mcse": 0.004561126505590477,
+          "rejection_rate": 0.0435,
+          "rejection_mcse": 0.004561126505590478
+        },
+        "gls_random_intercept": {
+          "mean_estimate": -0.00017461955418295836,
+          "bias": -0.00017461955418295836,
+          "bias_mcse": 0.00040971311561462847,
+          "empirical_se": 0.018322927555750795,
+          "empirical_se_mcse": 0.00028978337729449057,
+          "mean_model_se": 0.01890365056868869,
+          "se_ratio": 1.0316937897162417,
+          "coverage": 0.957,
+          "coverage_mcse": 0.004536022486716751,
+          "rejection_rate": 0.043,
+          "rejection_mcse": 0.004536022486716748
+        }
+      },
+      "within_participant_correlation_note": "sigma_u is the SD of the participant random intercept on the logit scale"
+    },
+    {
+      "scenario": {
+        "n_participants": 1026,
+        "p_control": [
+          0.8560274739142872,
+          0.8560274739142872
+        ],
+        "log_or": [
+          0.0,
+          0.0
+        ],
+        "sigma_u": 2.0,
+        "effect_by_propensity": 0.0,
+        "carryover_log_or": 0.0,
+        "withdraw_if_responded": 0.0,
+        "withdraw_if_not": 0.0,
+        "allocation": "independent",
+        "block_size": 4,
+        "design": "rerandomisation"
+      },
+      "reps": 2000,
+      "seed": 20261232,
+      "alpha": 0.05,
+      "true_rd": 0.0,
+      "true_rd_mcse": 0.0,
+      "true_rd_by_opportunity": [
+        0.0,
+        0.0
+      ],
+      "mean_units": 2052.0,
+      "estimators": {
+        "independence_z": {
+          "mean_estimate": 0.0010098915415070336,
+          "bias": 0.0010098915415070336,
+          "bias_mcse": 0.00043320386087419805,
+          "empirical_se": 0.01937346562060137,
+          "empirical_se_mcse": 0.0003063979967368553,
+          "mean_model_se": 0.01912521405517031,
+          "se_ratio": 0.9871860011888078,
+          "coverage": 0.9425,
+          "coverage_mcse": 0.005205465877325487,
+          "rejection_rate": 0.0575,
+          "rejection_mcse": 0.005205465877325487
+        },
+        "independence_robust": {
+          "mean_estimate": 0.0010098915415071147,
+          "bias": 0.0010098915415071147,
+          "bias_mcse": 0.000433203860874198,
+          "empirical_se": 0.019373465620601365,
+          "empirical_se_mcse": 0.00030639799673685524,
+          "mean_model_se": 0.01912975612283313,
+          "se_ratio": 0.9874204490543458,
+          "coverage": 0.9435,
+          "coverage_mcse": 0.005162739098579358,
+          "rejection_rate": 0.0565,
+          "rejection_mcse": 0.005162739098579358
+        },
+        "gee_exchangeable": {
+          "mean_estimate": 0.0007515248031265876,
+          "bias": 0.0007515248031265876,
+          "bias_mcse": 0.0004107430564086477,
+          "empirical_se": 0.01836898790831534,
+          "empirical_se_mcse": 0.0002905118375519967,
+          "mean_model_se": 0.017798078121917506,
+          "se_ratio": 0.968919910598918,
+          "coverage": 0.9395,
+          "coverage_mcse": 0.005331029450303197,
+          "rejection_rate": 0.0605,
+          "rejection_mcse": 0.005331029450303197
+        },
+        "gls_random_intercept": {
+          "mean_estimate": 0.0007515248031265876,
+          "bias": 0.0007515248031265876,
+          "bias_mcse": 0.0004107430564086477,
+          "empirical_se": 0.01836898790831534,
+          "empirical_se_mcse": 0.0002905118375519967,
+          "mean_model_se": 0.01781193396706529,
+          "se_ratio": 0.9696742169993002,
+          "coverage": 0.937,
+          "coverage_mcse": 0.00543281694887652,
+          "rejection_rate": 0.063,
+          "rejection_mcse": 0.005432816948876522
+        }
+      },
+      "within_participant_correlation_note": "sigma_u is the SD of the participant random intercept on the logit scale"
+    },
+    {
+      "scenario": {
+        "n_participants": 1026,
+        "p_control": [
+          0.912615173831344,
+          0.912615173831344
+        ],
+        "log_or": [
+          0.0,
+          0.0
+        ],
+        "sigma_u": 3.0,
+        "effect_by_propensity": 0.0,
+        "carryover_log_or": 0.0,
+        "withdraw_if_responded": 0.0,
+        "withdraw_if_not": 0.0,
+        "allocation": "independent",
+        "block_size": 4,
+        "design": "rerandomisation"
+      },
+      "reps": 2000,
+      "seed": 20261242,
+      "alpha": 0.05,
+      "true_rd": 0.0,
+      "true_rd_mcse": 0.0,
+      "true_rd_by_opportunity": [
+        0.0,
+        0.0
+      ],
+      "mean_units": 2052.0,
+      "estimators": {
+        "independence_z": {
+          "mean_estimate": -9.11350475479748e-05,
+          "bias": -9.11350475479748e-05,
+          "bias_mcse": 0.00041428354939455615,
+          "empirical_se": 0.018527323568122388,
+          "empirical_se_mcse": 0.00029301597026252726,
+          "mean_model_se": 0.019107863517006,
+          "se_ratio": 1.0313342586558198,
+          "coverage": 0.9605,
+          "coverage_mcse": 0.004355441998236229,
+          "rejection_rate": 0.0395,
+          "rejection_mcse": 0.00435544199823623
+        },
+        "independence_robust": {
+          "mean_estimate": -9.113504754789404e-05,
+          "bias": -9.113504754789404e-05,
+          "bias_mcse": 0.00041428354939455615,
+          "empirical_se": 0.018527323568122388,
+          "empirical_se_mcse": 0.00029301597026252726,
+          "mean_model_se": 0.01910238388014616,
+          "se_ratio": 1.0310384988910761,
+          "coverage": 0.9615,
+          "coverage_mcse": 0.004302194207610808,
+          "rejection_rate": 0.0385,
+          "rejection_mcse": 0.004302194207610809
+        },
+        "gee_exchangeable": {
+          "mean_estimate": -0.00024924578361069086,
+          "bias": -0.00024924578361069086,
+          "bias_mcse": 0.000356191091843367,
+          "empirical_se": 0.01592934988683279,
+          "empirical_se_mcse": 0.00025192812634699467,
+          "mean_model_se": 0.016367012430133235,
+          "se_ratio": 1.0274752294606961,
+          "coverage": 0.9615,
+          "coverage_mcse": 0.004302194207610808,
+          "rejection_rate": 0.0385,
+          "rejection_mcse": 0.004302194207610809
+        },
+        "gls_random_intercept": {
+          "mean_estimate": -0.00024924578361069086,
+          "bias": -0.00024924578361069086,
+          "bias_mcse": 0.000356191091843367,
+          "empirical_se": 0.01592934988683279,
+          "empirical_se_mcse": 0.00025192812634699467,
+          "mean_model_se": 0.016379150892080977,
+          "se_ratio": 1.028237248126491,
+          "coverage": 0.9605,
+          "coverage_mcse": 0.004355441998236229,
+          "rejection_rate": 0.0395,
+          "rejection_mcse": 0.00435544199823623
+        }
+      },
+      "within_participant_correlation_note": "sigma_u is the SD of the participant random intercept on the logit scale"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "rerandswat: plan and analyse re-randomisation studies within trials",
+  "upload_type": "software",
+  "description": "<p>Python library and CLI for re-randomisation SWATs (studies within a trial) of retention interventions: power and minimum detectable difference, simulation of correlated retention outcomes with changing effects, carry-over and withdrawal, independence, cluster-robust, GEE and random-intercept estimators, randomisation lists and a design-requirement checker. Follows and reproduces the planning numbers of Goulao, Duncan, Innes, Ramsay and Kahan (Trials 2023; doi:10.1186/s13063-023-07323-y). Independent implementation; not endorsed by the paper's authors. Research and education use only.</p>",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "orcid": "0009-0007-8481-0498", "affiliation": "Decadentry"}
+  ],
+  "keywords": ["re-randomisation", "study within a trial", "SWAT", "trial retention", "randomised trials", "sample size", "simulation study", "dental trials"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1186/s13063-023-07323-y", "relation": "isDerivedFrom", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.1016/j.jclinepi.2020.01.018", "relation": "references", "resource_type": "publication-article", "scheme": "doi"}
+  ]
+}

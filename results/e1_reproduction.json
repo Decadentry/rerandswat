@@ -1,0 +1,161 @@
+{
+  "paper": {
+    "rerand_90": 5.9,
+    "rerand_80": 5.2,
+    "parallel_90": 8.2,
+    "parallel_80": 7.2,
+    "reduction_pct_approx": 28
+  },
+  "reproduction": [
+    {
+      "n_participants": 1026,
+      "k_opportunities": 2,
+      "p0": 0.75,
+      "power": 0.9,
+      "alpha": 0.05,
+      "method": "pooled",
+      "n_opportunities_rerand": 2052.0,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.05926114394057918,
+      "mdd_parallel": 0.08211862503820874,
+      "relative_reduction": 0.2783470995403816
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 2,
+      "p0": 0.75,
+      "power": 0.8,
+      "alpha": 0.05,
+      "method": "pooled",
+      "n_opportunities_rerand": 2052.0,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.05155876482378252,
+      "mdd_parallel": 0.07167988719760075,
+      "relative_reduction": 0.2807080641512466
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 2,
+      "p0": 0.75,
+      "power": 0.9,
+      "alpha": 0.05,
+      "method": "unpooled",
+      "n_opportunities_rerand": 2052.0,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.05917404088896359,
+      "mdd_parallel": 0.08188374701383157,
+      "relative_reduction": 0.27734082712448327
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 2,
+      "p0": 0.75,
+      "power": 0.8,
+      "alpha": 0.05,
+      "method": "unpooled",
+      "n_opportunities_rerand": 2052.0,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.051492713590350986,
+      "mdd_parallel": 0.07150029034081412,
+      "relative_reduction": 0.27982511196940296
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 2,
+      "p0": 0.75,
+      "power": 0.9,
+      "alpha": 0.05,
+      "method": "arcsine",
+      "n_opportunities_rerand": 2052.0,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.05920396548632217,
+      "mdd_parallel": 0.08194028724343587,
+      "relative_reduction": 0.27747427452342843
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 2,
+      "p0": 0.75,
+      "power": 0.8,
+      "alpha": 0.05,
+      "method": "arcsine",
+      "n_opportunities_rerand": 2052.0,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.05151411134345351,
+      "mdd_parallel": 0.07154522892885765,
+      "relative_reduction": 0.2799783840977357
+    }
+  ],
+  "extensions_power90": [
+    {
+      "n_participants": 1026,
+      "k_opportunities": 3,
+      "p0": 0.75,
+      "power": 0.9,
+      "alpha": 0.05,
+      "method": "pooled",
+      "n_opportunities_rerand": 3078.0,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.04880900163466351,
+      "mdd_parallel": 0.08211862503820874,
+      "relative_reduction": 0.4056281189321752,
+      "retention": 1.0
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 2,
+      "p0": 0.75,
+      "power": 0.9,
+      "alpha": 0.05,
+      "method": "pooled",
+      "n_opportunities_rerand": 1949.4,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.0607248558138331,
+      "mdd_parallel": 0.08211862503820874,
+      "relative_reduction": 0.26052274029699596,
+      "retention": 0.9
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 2,
+      "p0": 0.75,
+      "power": 0.9,
+      "alpha": 0.05,
+      "method": "pooled",
+      "n_opportunities_rerand": 1846.8000000000002,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.062304407844477265,
+      "mdd_parallel": 0.08211862503820874,
+      "relative_reduction": 0.24128773691123273,
+      "retention": 0.8
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 3,
+      "p0": 0.75,
+      "power": 0.9,
+      "alpha": 0.05,
+      "method": "pooled",
+      "n_opportunities_rerand": 2780.46,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.05125166347091201,
+      "mdd_parallel": 0.08211862503820874,
+      "relative_reduction": 0.3758825912262259,
+      "retention": 0.9
+    },
+    {
+      "n_participants": 1026,
+      "k_opportunities": 3,
+      "p0": 0.75,
+      "power": 0.9,
+      "alpha": 0.05,
+      "method": "pooled",
+      "n_opportunities_rerand": 2503.4400000000005,
+      "n_units_parallel": 1026.0,
+      "mdd_rerand": 0.05389501893274615,
+      "mdd_parallel": 0.08211862503820874,
+      "relative_reduction": 0.34369311581057904,
+      "retention": 0.8
+    }
+  ]
+}
