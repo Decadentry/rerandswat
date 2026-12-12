@@ -185,6 +185,9 @@ Please cite the software and the paper it follows:
 Boustani Hezarani H. rerandswat: plan and analyse re-randomisation studies within trials (v1.0.0). Zenodo; 2026.
 doi:10.5281/zenodo.25134319 (all versions: doi:10.5281/zenodo.25134318). See `CITATION.cff`.
 
+Technical note (4 pages, CC BY 4.0): [doi:10.5281/zenodo.25134366](https://doi.org/10.5281/zenodo.25134366)
+(also `docs/technical_note.pdf`).
+
 
 Goulao B, Duncan A, Innes K, Ramsay CR, Kahan BC. Using re-randomisation designs to increase the efficiency and
 applicability of retention studies within trials: a case study. *Trials* 2023;24:299.
